@@ -6,5 +6,5 @@ El backend se levanta con:
 
 
 El frontend se levanta con:   
-    set NODE_OPTIONS=--openssl-legacy-provider
+    set NODE_OPTIONS=--openssl-legacy-provider    
     npm start
