@@ -1,0 +1,13 @@
+timestamp,log_level,source,message,request_id,user_id
+2025-09-23T06:44:33.593Z,DEBUG,auth-service,Payment processed for order ID: 887,8ccf1986-79f7-4e21-81c6-fe57f93bd078,1383
+2025-09-21T09:15:27.392Z,DEBUG,user-api,Failed to authenticate user ID: 9238,19e83a28-51b5-4e0a-bf0e-f98ed1108a2f,52
+2025-09-12T05:42:26.254Z,ERROR,payment-service,Failed to authenticate user ID: 5451,127cae3f-5188-4fca-82eb-b5a1e63de912,940
+2025-09-04T10:47:42.937Z,WARNING,notification-worker,User logged in successfully ID: 451,a8c2cac1-d5b4-42e0-853a-1b743e25b6de,1287
+2025-09-18T04:52:42.619Z,DEBUG,auth-service,Database connection established ID: 4651,671c222f-4da1-4c59-aa69-ad8e7d038a11,1354
+2025-09-07T13:07:55.091Z,ERROR,database-connector,Failed to authenticate user ID: 1732,8af066e5-e8f8-4c9e-a635-49d6331e1a89,944
+2025-09-22T14:33:05.663Z,ERROR,database-connector,Database connection established ID: 3101,2cbc6dc9-af25-4669-ad35-f816fc2b9927,75
+2025-09-04T11:34:30.935Z,ERROR,database-connector,Payment processed for order ID: 1336,8d576ca0-e5e5-45fe-93ba-e00d2087fad3,1301
+2025-09-13T00:31:57.713Z,WARNING,notification-worker,Database connection established ID: 1205,45f93c99-dae1-49f1-a75d-9f3d87761f26,1024
+2025-09-19T04:41:45.131Z,INFO,notification-worker,Critical error: Unhandled exception in main loop ID: 3940,f5613861-e0d6-4405-87fb-8b89fb7196e6,1187
+2025-09-01T21:52:52.223Z,INFO,notification-worker,Critical error: Unhandled exception in main loop ID: 9128,6dbad59f-8d2a-41d8-a6c2-99feac504ab7,1180
+2025-08-25T12:41:07.945Z,DEBUG,notification-worker,Failed to authenticate user ID: 949,c5996ab6-9676-4ed9-88e4-fe168d1d2772,727

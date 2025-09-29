@@ -1,0 +1,5 @@
+com\example\loganalysis\repository\LogRepository.class
+com\example\loganalysis\controller\LogController.class
+com\example\loganalysis\model\LogEntry.class
+com\example\loganalysis\service\LogService.class
+com\example\loganalysis\LogAnalysisDashboardApplication.class
